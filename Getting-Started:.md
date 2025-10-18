@@ -43,8 +43,7 @@ Once the config is in place, launch MPV with any video file. You should immediat
 To use a specific profile:
 
 ```bash
-mpv --profile=realism video.mkv
-```
+mpv --profile=realism video.mkv```
 
 Optional: Add Lua Scripts
 Place Lua scripts in:
