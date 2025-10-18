@@ -42,8 +42,6 @@ Once the config is in place, launch MPV with any video file. You should immediat
 
 To use a specific profile:
 
-To use a specific profile:
-
 ```bash
 mpv --profile=realism video.mkv
 
