@@ -44,7 +44,6 @@ To use a specific profile:
 
 ```bash
 mpv --profile=realism video.mkv
-
 Optional: Add Lua Scripts
 Place Lua scripts in:
 portable_config/scripts/
